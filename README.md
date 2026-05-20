@@ -1,4 +1,6 @@
-## Hi there 👋
+### Hello 👋
+
+I'm currently learning how to code, specifically Python at the moment, in order to help me make my work more intuitive, easy, and productive
 
 <!--
 **mcwhite3/mcwhite3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
