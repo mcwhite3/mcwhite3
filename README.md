@@ -1,6 +1,6 @@
 ### Hello 👋
 
-I'm currently learning how to code, specifically Python at the moment, in order to help me make my work more intuitive, easy, and productive
+I'm a UX designer currently learning how to code, work with analytics, and databases in order to improve processes and optimize workflows!
 
 <!--
 **mcwhite3/mcwhite3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
